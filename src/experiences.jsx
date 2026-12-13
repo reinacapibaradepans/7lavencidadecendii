@@ -7,7 +7,7 @@ import {shuffle} from './puzzles.mjs';
 export {Customize} from './photo.jsx';
 
 const labels=['Tu energía actual','Lo que viene','Consejo del oráculo'];
-const tarotArt=['estrella','diago-estrella','campana','luz','diago-luna','campana','camino','corona','campana','luz','luz','corona','estrella','campana','camino','estrella','corona','luz','camino','luna','luna','diago-loco','diago-mago','diago-ahorcado','diago-emperador','corona'];
+const tarotArt=['estrella','diago-estrella','campana','luz','diago-luna','campana','camino','corona','campana','luz','luz','corona','estrella','campana','camino','estrella','corona','luz','camino','luna','luna','diago-loco','diago-mago','diago-ahorcado','diago-emperador','corona',"diago-sacerdotisa","diago-emperatriz","diago-hierofante","diago-enamorados","diago-carro","diago-fuerza","diago-ermitano","diago-rueda-fortuna","diago-justicia","diago-muerte","diago-templanza","diago-diablo","diago-torre"];
 
 function Tarot({earn}){
   const [draw,setDraw]=useState([]),[shuffling,setShuffling]=useState(false),[serial,setSerial]=useState(0);

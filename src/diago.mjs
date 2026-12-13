@@ -24,7 +24,20 @@ export const diagoTarot=[
 ['Tienes labia de sobra, criatura','Una buena conversación puede abrir puertas','Usa tu encanto sin vender humo'],
 ['Estás en pausa esperando un visto','Mirar las cosas desde otro ángulo puede ayudarte','Suelta el drama, no tu dignidad'],
 ['Hoy toca poner límites, hasta al casi algo','Puede aparecer una oportunidad de liderar','Que viva el rock, pero organiza al equipo'],
-['Gus gus, ya huele a integración','Puede haber una noche memorable','Disfruta sin presionar a nadie']];
+['Gus gus, ya huele a integración','Puede haber una noche memorable','Disfruta sin presionar a nadie'],
+["Sabes más de lo que dices, criatura.", "Puede aparecer un chisme con giro de novela.", "Escucha primero; no actives código escalera sin contexto."],
+["Andas en tu era de abundancia y fotitos bonitas.", "Quizá te llegue una invitación que no esperabas.", "Date tu lugar, no mendigues corazoncitos."],
+["Hoy das consejos como si fueras líder de todas las áreas.", "Alguien podría pedirte orientación.", "Predica con el ejemplo, no con veinte audios."],
+["Yalazaaaaa, tu corazón tiene varias pestañas abiertas.", "Podría surgir una conversación con química.", "Pregunta directamente; el visto no es una declaración de amor."],
+["Estás en modo protagonista, sin frenos para tus metas.", "Un plan improvisado puede sacarte de la rutina.", "Avanza con cabeza, no con puro código escalera."],
+["Tienes fuerza para no contestar esa indirecta.", "Una situación incómoda podría terminar en risas.", "Domina el impulso de mandar otro mensaje a medianoche."],
+["Gus gus, necesitas modo avión y una chocolatada.", "Una pausa podría aclarar lo que quieres.", "Desconéctate del chisme un ratito, criatura."],
+["Tu semestre parece una ruleta de planes.", "Puede aparecer un giro inesperado en tu rutina.", "Si cambia el plan, improvisa sin perder la dignidad."],
+["Estás haciendo balance de quién puso de su parte.", "Una conversación podría aclarar un malentendido.", "No condenes a nadie por una captura sin contexto."],
+["Ya toca jubilar una temporada de drama.", "Un cambio podría abrir una etapa más bonita.", "Suelta el casi algo si no te hace bien; no es una muerte literal."],
+["Necesitas equilibrio entre el TIF y el chisme.", "Un plan tranquilo podría devolverte la energía.", "Que viva el rock, pero también el descanso."],
+["Yalazaaaaa, la tentación de escribirle otra vez está fuerte.", "Puede surgir un coqueteo inesperado.", "Disfruta sin perder tus límites ni presionar a nadie."],
+["Tu plan perfecto tiene potencial de plot twist.", "Un cambio inesperado podría darte una buena anécdota.", "Respira antes de mandar el mensaje al grupo equivocado."]];
 const romance=['Yalazaaaaa, la bola ve posibilidades, no capturas de WhatsApp.','Hay química imaginaria y falta iniciativa. Habla con respeto.','Código escalera en observación: no confundas miraditas con promesas.','Tu casi algo necesita comunicación, no otra indirecta.','Gus gus… la bola no lee mentes, criatura.'];
 const study=['La bola recomienda menos scroll y más repaso.','Que viva el rock, pero entrega el informe primero.','El universo no hace tu TIF, criatura.'];
 const social=['Se viene potencial de anécdota, prepara la chocolatada.','Código escalera: procede con humor y respeto.','Que viva el rock y que nadie quede fuera.'];

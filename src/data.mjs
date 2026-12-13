@@ -49,6 +49,19 @@ export const tarot = [
   ['El Ahorcado','✦'],
   ['El Emperador','✦'],
   ['La Gran Celebración','❊','Traes ganas de reunirte','Volverás a reírte de una vieja historia','Guarda un lugar para quien se sume'],
+  ["La Sacerdotisa", "☾"],
+  ["La Emperatriz", "♕"],
+  ["El Hierofante", "✦"],
+  ["Los Enamorados", "♥"],
+  ["El Carro", "✦"],
+  ["La Fuerza", "∞"],
+  ["El Ermitaño", "☾"],
+  ["La Rueda de la Fortuna", "❈"],
+  ["La Justicia", "⚖"],
+  ["La Muerte", "✦"],
+  ["La Templanza", "✧"],
+  ["El Diablo", "ϟ"],
+  ["La Torre", "ϟ"],
 ];
 export const signs = ['Aries','Tauro','Géminis','Cáncer','Leo','Virgo','Libra','Escorpio','Sagitario','Capricornio','Acuario','Piscis'];
 export const signIcons = ['♈','♉','♊','♋','♌','♍','♎','♏','♐','♑','♒','♓'];
