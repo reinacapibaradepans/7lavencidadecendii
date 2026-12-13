@@ -21,3 +21,77 @@
 .activity-awards .award-card-top .award-card-sticker{position:static;display:block;width:min(100%,240px);max-width:100%;height:auto;aspect-ratio:1;object-fit:contain;transform:none;animation:none;filter:drop-shadow(0 4px 10px #ffe0a045);}
 .activity-awards .award-card:hover .award-card-sticker,.activity-awards .award-card:focus-within .award-card-sticker{transform:none;}
 .activity-awards .award-card-top h2{margin:0 0 8px;max-width:100%;line-height:1.15;}
+
+/* CORRECCION DE CONFESIONES Y RANKING */
+
+/* CONFESIONES */
+
+.activity-cartitas .letter-open p {
+  background: #fff8ed !important;
+  color: #38231e !important;
+  text-shadow: none !important;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.6;
+  padding: 16px !important;
+  border-radius: 10px;
+  border: 1px solid #dfb788;
+  opacity: 1 !important;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.activity-cartitas .letter-open .letter-toggle {
+  color: #fff4dd !important;
+}
+
+/* RANKING */
+
+.activity-ranking table thead th {
+  color: #ffe6ac !important;
+  background: #241b30;
+  text-shadow: none !important;
+  padding: 14px;
+}
+
+.activity-ranking table tbody td {
+  color: #fff5df !important;
+  text-shadow: none !important;
+  padding: 14px;
+}
+
+.activity-ranking table tbody tr {
+  background: #20162bd9;
+}
+
+.activity-ranking table tbody tr:nth-child(even) {
+  background: #38283ce6;
+}
+
+/* POSICION DEL USUARIO */
+
+.activity-ranking table tbody tr.my-rank,
+.activity-ranking table tbody tr.my-rank td {
+  background: #e1ecf7 !important;
+  color: #172c46 !important;
+  text-shadow: none !important;
+  font-weight: 700;
+}
+
+/* PRIMER PUESTO */
+
+.activity-ranking table tbody tr:first-child,
+.activity-ranking table tbody tr:first-child td {
+  background: #f4d58b !important;
+  color: #493015 !important;
+  text-shadow: none !important;
+  font-weight: 800;
+}
+
+.activity-ranking table tbody tr:first-child td:first-child::before {
+  content: "🏆 ";
+}
+
+.activity-ranking table tbody tr:hover td {
+  box-shadow: inset 0 -2px 0 #d9b36a;
+}
