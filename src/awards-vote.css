@@ -102,4 +102,95 @@
   opacity: 1;
 }
 
+/* CORRECCION DEL PANEL PRIVADO DE RESULTADOS */
 
+.activity-awards .standings-panel {
+  background: #fff8ed !important;
+  color: #302015 !important;
+  border: 2px solid #d9b36a !important;
+  border-radius: 22px;
+  padding: 24px;
+}
+
+.activity-awards .standings-panel h2 {
+  color: #49321f !important;
+  text-shadow: none !important;
+  font-size: 26px;
+}
+
+.activity-awards .standings-panel p,
+.activity-awards .standings-panel label,
+.activity-awards .standings-panel small,
+.activity-awards .standings-panel summary,
+.activity-awards .standings-panel strong {
+  color: #302015 !important;
+  text-shadow: none !important;
+}
+
+.activity-awards .standings-card {
+  background: #ffffff !important;
+  border: 1px solid #dfcba7 !important;
+  border-radius: 16px;
+  padding: 18px;
+  color: #302015 !important;
+  box-shadow: 0 4px 12px #49321f12;
+}
+
+.activity-awards .standings-card h3 {
+  color: #69471e !important;
+  text-shadow: none !important;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.activity-awards .standings-card li,
+.activity-awards .standings-card li span,
+.activity-awards .standings-card li b,
+.activity-awards .standings-card details {
+  color: #302015 !important;
+  text-shadow: none !important;
+}
+
+.activity-awards .standings-empty {
+  color: #806b54 !important;
+  opacity: 1 !important;
+}
+
+.activity-awards .standings-count {
+  color: #69471e !important;
+  font-weight: 800;
+  margin: 16px 0;
+}
+
+.activity-awards .standings-leader {
+  background: #f7e7bc;
+  border-radius: 8px;
+  padding: 8px;
+  color: #69471e !important;
+}
+
+.activity-awards .standings-card li i {
+  background: linear-gradient(90deg, #aa7027, #efc65c);
+  height: 8px;
+}
+
+.activity-awards .standings-panel input {
+  background: #ffffff !important;
+  color: #302015 !important;
+  border: 1px solid #d9b36a;
+}
+
+.activity-awards .standings-photos img {
+  border: 2px solid #d9b36a;
+  border-radius: 10px;
+}
+
+@media (max-width: 600px) {
+  .activity-awards .standings-panel {
+    padding: 14px;
+  }
+
+  .activity-awards .standings-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
