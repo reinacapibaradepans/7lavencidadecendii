@@ -1,0 +1,28 @@
+.vote-form{gap:.7rem}
+.vote-picker{display:grid;gap:.5rem}
+.vote-people{border:1px solid #1c3d6a38;border-radius:14px;padding:.35rem;max-height:214px;overflow:auto;display:grid;gap:2px;background:#ffffffb8;margin:0}
+.vote-people legend{font-weight:800;font-size:.86rem;padding:0 .3rem}
+.vote-people label{display:flex;align-items:center;gap:.5rem;padding:.42rem .55rem;border-radius:10px;cursor:pointer;font-size:.9rem;line-height:1.2}
+.vote-people label:hover,.vote-people label:focus-within{background:#e9f2fb}
+.vote-people label[data-selected="true"]{background:#d6e8fa;box-shadow:inset 0 0 0 2px var(--award-accent,#244d84);font-weight:800}
+.vote-people input[type=radio]{accent-color:var(--award-accent,#244d84)}
+.vote-extras{border:1px dashed #1c3d6a55;border-radius:12px;padding:.5rem .7rem;background:#fffdf6}
+.vote-extras summary{cursor:pointer;font-weight:800;display:flex;align-items:center;gap:.4rem;font-size:.9rem}
+.vote-extras summary small{font-weight:500;opacity:.75}
+.vote-extras label{display:grid;gap:.25rem;margin-top:.6rem}
+.vote-extras textarea{resize:vertical;font:inherit;padding:.5rem;border-radius:10px;border:1px solid #1c3d6a55}
+.standings-panel{margin-top:2rem;padding:1.2rem;border-radius:22px;background:#fff9efee;border:2px solid #e0b24a;box-shadow:0 12px 34px #10264b2b}
+.standings-panel h2{display:flex;align-items:center;gap:.5rem;margin:0 0 .3rem}
+.standings-count{display:flex;align-items:center;gap:.4rem;font-weight:800}
+.standings-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:.9rem;margin-top:.8rem}
+.standings-card{background:#fff;border-radius:16px;padding:.9rem;border:1px solid #1c3d6a2e}
+.standings-card h3{font-size:.98rem;margin:0 0 .4rem}
+.standings-leader{display:flex;align-items:center;gap:.35rem;font-size:.88rem;margin:.1rem 0 .5rem}
+.standings-card ol{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.standings-card li{position:relative;display:grid;grid-template-columns:1fr auto;gap:.1rem .6rem;font-size:.84rem;padding-bottom:.35rem}
+.standings-card li i{grid-column:1/-1;height:6px;border-radius:6px;background:linear-gradient(90deg,#d94556,#e9ae36);transition:width .5s}
+.standings-card li details{grid-column:1/-1;font-size:.8rem}
+.standings-card li details p{margin:.2rem 0;font-style:italic}
+.standings-photos{display:flex;gap:.3rem;flex-wrap:wrap}
+.standings-photos img{width:64px;height:64px;object-fit:cover;border-radius:8px}
+.standings-empty{opacity:.7;font-size:.85rem}
