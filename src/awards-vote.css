@@ -26,3 +26,80 @@
 .standings-photos{display:flex;gap:.3rem;flex-wrap:wrap}
 .standings-photos img{width:64px;height:64px;object-fit:cover;border-radius:8px}
 .standings-empty{opacity:.7;font-size:.85rem}
+
+/* CORRECCION DE VISIBILIDAD AWARDS */
+
+.activity-awards .vote-people {
+  background: #fff8ed !important;
+  border: 2px solid #d9b36a;
+  border-radius: 14px;
+  max-height: 230px;
+}
+
+.activity-awards .vote-people label {
+  display: flex !important;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  color: #302015 !important;
+  padding: 12px 8px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.activity-awards .vote-people label span {
+  color: #302015 !important;
+  opacity: 1 !important;
+}
+
+.activity-awards .vote-people input[type="radio"] {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+  accent-color: #9b702e;
+}
+
+.activity-awards .vote-people svg {
+  color: #9b702e !important;
+  flex-shrink: 0;
+}
+
+.activity-awards .vote-people label:hover {
+  background: #f3e5cc !important;
+}
+
+.activity-awards .vote-people label[data-selected="true"] {
+  background: #ead09a !important;
+  border-radius: 8px;
+}
+
+.activity-awards .vote-people legend {
+  color: #ffffff !important;
+  background: #49321f;
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+
+.activity-awards .vote-people small {
+  color: #302015 !important;
+}
+
+.activity-awards .vote-extras {
+  background: #fff8ed !important;
+  color: #302015 !important;
+  border: 1px solid #d9b36a;
+}
+
+.activity-awards .vote-extras summary,
+.activity-awards .vote-extras label,
+.activity-awards .vote-extras small,
+.activity-awards .vote-extras svg {
+  color: #302015 !important;
+}
+
+.activity-awards .vote-picker input::placeholder {
+  color: #d8c8b4 !important;
+  opacity: 1;
+}
+
+
